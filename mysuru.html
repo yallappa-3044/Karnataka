@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mysuru District</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Mysuru District</h1>
+<div class="tabs">
+    <button class="tab-btn active" onclick="openTab('about')">About</button>
+    <button class="tab-btn" onclick="openTab('places')">visiting Places</button>
+    <button class="tab-btn" onclick="openTab('food')">Food</button>
+    <button class="tab-btn" onclick="openTab('culture')">Culture</button>
+</div>
+<div id="about" class="tab-content active">
+    <div class="about-container">
+        <img src="mysuru.jpg" alt="Mysuru">
+
+        <div class="about-text">
+            <h2>About Mysuru</h2>
+            <p>
+                Mysuru (Mysore) is one of the most famous districts of Karnataka 
+                and is known as the Cultural Capital of Karnataka.
+                <br><br>
+                It is located in the southern part of the state and is rich in 
+                history, heritage, and royal traditions.
+                <br><br>
+                Mysuru was the capital of the Wadiyar dynasty and still reflects 
+                its royal legacy.
+            </p>
+        </div>
+    </div>
+</div>
+<div id="places" class="tab-content">
+    <h2>Famous Places</h2>
+    <div class="places-container">
+        <div class="place-card">
+            <img src="mysuru.jpg" alt="Mysore Palace">
+            <h3>Mysore Palace</h3>
+            <p>Mysore Palace is one of the most famous tourist attractions in India. 
+            It was the royal residence of the Wadiyar dynasty and is known for its 
+            stunning architecture and grand Dasara celebrations.</p>
+             <a href="https://en.wikipedia.org/wiki/Mysore_Palace" target="_blank">Official Website</a>
+            </p>
+        </div>
+        <div class="place-card">
+            <img src="mysuru.1.jpg" alt="Chamundi Hills">
+            <h3>Chamundi Hills</h3>
+            <p>Chamundi Hills is a sacred hill overlooking Mysuru city. 
+            It is home to the famous Chamundeshwari Temple and offers 
+            a beautiful panoramic view of the city.</p>
+            <a href="https://chamundeshwaritemple.in/" target="_blank">Official Website</a>
+        </div>
+
+        
+        <div class="place-card">
+            <img src="mysuru2.jpg" alt="Brindavan Gardens">
+            <h3>Brindavan Gardens</h3>
+            <p>Located near Krishna Raja Sagara Dam, Brindavan Gardens 
+            is famous for its musical fountain show and well-maintained 
+            symmetrical garden design.</p>
+            <a href="https://en.wikipedia.org/wiki/Brindavan_Gardens" target="_blank">Official Website</a>
+        </div>
+
+        <!-- Mysuru Zoo -->
+        <div class="place-card">
+            <img src="mysuru3.jpg" alt="Mysuru Zoo">
+            <h3>Mysuru Zoo</h3>
+            <p>Mysuru Zoo is one of the oldest and well-maintained zoos in India. 
+            It houses a wide variety of animals and is popular among families and tourists.</p>
+            <a href="https://www.mysuruzoo.info/" target="_blank">Official Website</a>
+        </div>
+
+        <!-- Srirangapatna -->
+        <div class="place-card">
+            <img src="srirangapatna.jpg" alt="Srirangapatna">
+            <h3>Srirangapatna</h3>
+            <p>Srirangapatna is a historic town near Mysuru known for 
+            Tipu Sultan’s fort and ancient temples. It played an important 
+            role in South Indian history.</p>
+            <a href="https://en.wikipedia.org/wiki/Srirangapatna" target="_blank">Official Website</a>
+        </div>
+
+        <!-- Ranganathittu Bird Sanctuary -->
+        <div class="place-card">
+            <img src="ranganathittu.jpg" alt="Ranganathittu Bird Sanctuary">
+            <h3>Ranganathittu Bird Sanctuary</h3>
+            <p>This bird sanctuary is a paradise for bird lovers. 
+            It is home to many migratory birds and offers boat rides 
+            to view birds closely.</p>
+            <a href="https://www.ranganathittu.in/" target="_blank">Official Website</a>
+        </div>
+
+    </div>
+
+</div>
+</div>
+<div id="food" class="tab-content">
+
+    <h2>Famous Food of Mysuru</h2>
+
+    <div class="food-container">
+        <!-- Khara Bath -->
+<div class="food-card">
+    <img src="kharabath.jpg" alt="Khara Bath">
+    <h3>Khara Bath</h3>
+    <p>
+        A spicy semolina dish commonly served for breakfast in Mysuru.
+        It is usually paired with Kesari Bath.
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Upma" target="_blank">More Info</a>
+    </p>
+</div>
+
+<!-- Kesari Bath -->
+<div class="food-card">
+    <img src="kesaribath.jpg" alt="Kesari Bath">
+    <h3>Kesari Bath</h3>
+    <p>
+        A sweet semolina dessert flavored with saffron and dry fruits.
+        Often served along with Khara Bath.
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Kesari_bath" target="_blank">More Info</a>
+    </p>
+</div>
+
+<!-- Thatte Idli -->
+<div class="food-card">
+    <img src="thatteidli.jpeg" alt="Thatte Idli">
+    <h3>Thatte Idli</h3>
+    <p>
+        Soft and flat idlis served with chutney and sambar.
+        A popular breakfast item in Mysuru.
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Idli" target="_blank">More Info</a>
+    </p>
+</div>
+
+<!-- Mysore Bondas -->
+<div class="food-card">
+    <img src="mysorebonda.jpg" alt="Mysore Bonda">
+    <h3>Mysore Bonda</h3>
+    <p>
+        Crispy deep-fried snack made from flour and spices.
+        Best enjoyed with coconut chutney.
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Bonda" target="_blank">More Info</a>
+    </p>
+</div>
+
+<!-- Obbattu (Holige) -->
+<div class="food-card">
+    <img src="obbattu.jpg" alt="Obbattu">
+    <h3>Obbattu (Holige)</h3>
+    <p>
+        A traditional sweet flatbread stuffed with jaggery and lentils.
+        Prepared during festivals and celebrations.
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Obbattu" target="_blank">More Info</a>
+    </p>
+</div>
+
+        <!-- Mysore Pak -->
+        <div class="food-card">
+            <img src="mysorepak.jpg" alt="Mysore Pak">
+            <h3>Mysore Pak</h3>
+            <p>
+                Mysore Pak is a famous sweet made from ghee, sugar, and gram flour. 
+                It originated in the royal kitchens of Mysore Palace.
+                <br>
+                <a href="https://en.wikipedia.org/wiki/Mysore_pak" target="_blank">More Info</a>
+            </p>
+        </div>
+
+        <!-- Bisi Bele Bath -->
+        <div class="food-card">
+            <img src="bisibelebath.jpg" alt="Bisi Bele Bath">
+            <h3>Bisi Bele Bath</h3>
+            <p>
+                A traditional Karnataka dish made with rice, lentils, vegetables,
+                and special spices. It is served hot and is very flavorful.
+                <br>
+                <a href="https://en.wikipedia.org/wiki/Bisi_Bele_Bath" target="_blank">More Info</a>
+            </p>
+        </div>
+
+        <!-- Mysore Masala Dosa -->
+        <div class="food-card">
+            <img src="mysoredosa.webp" alt="Mysore Masala Dosa">
+            <h3>Mysore Masala Dosa</h3>
+            <p>
+                A crispy dosa filled with spicy potato mixture and special red chutney.
+                It is one of the most popular breakfast items in Mysuru.
+                <br>
+                <a href="https://en.wikipedia.org/wiki/Dosa" target="_blank">More Info</a>
+            </p>
+        </div>
+
+        <!-- Ragi Mudde -->
+        <div class="food-card">
+            <img src="ragimudrde.jpg" alt="Ragi Mudde">
+            <h3>Ragi Mudde</h3>
+            <p>
+                A healthy traditional dish made from finger millet flour.
+                It is commonly eaten with sambar or curry.
+                <br>
+                <a href="https://en.wikipedia.org/wiki/Ragi_mudde" target="_blank">More Info</a>
+            </p>
+        </div>
+
+        <!-- Puliyogare -->
+        <div class="food-card">
+            <img src="puliyogare.jpg" alt="Puliyogare">
+            <h3>Puliyogare</h3>
+            <p>
+                Also known as tamarind rice, Puliyogare is a tangy and spicy rice dish
+                widely prepared during festivals.
+                <br>
+                <a href="https://en.wikipedia.org/wiki/Puliyogare" target="_blank">More Info</a>
+            </p>
+        </div>
+
+        <!-- Maddur Vada -->
+        <div class="food-card">
+            <img src="maddurvada.jpg" alt="Maddur Vada">
+            <h3>Maddur Vada</h3>
+            <p>
+                A crispy snack originating from Maddur near Mysuru.
+                It is best enjoyed with tea.
+                <br>
+                <a href="https://en.wikipedia.org/wiki/Maddur_vada" target="_blank">More Info</a>
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<div id="culture" class="tab-content">
+    <h2>Culture</h2>
+    <img src="mysuru.jpg" alt="Mysuru Culture" class="culture-image">
+    <p>
+<b>Mysuru Dasara is celebrated grandly.</b>The city is known for classical music, silk sarees, and sandalwood products.<br></b>Mysore District is renowned as the cultural capital of Karnataka, 
+with a heritage deeply rooted in centuries of royal patronage, 
+particularly by the Wodeyar dynasty, who ruled the Mysore Kingdom 
+for over four centuries.
+<br><br>This legacy has fostered a distinct "Mysore style" in art, 
+architecture, music, and literature, evident in its palaces, 
+museums, and festivals.Mysuru Dasara is one of the grandest and most famous festivals celebrated in Karnataka. 
+It is a ten-day festival that symbolizes the victory of good over evil.
+<br><br>
+
+The festival dates back to the rule of the Wodeyar dynasty, 
+who began celebrating Dasara in a royal and magnificent manner in the 17th century.
+<br><br>
+
+The highlight of Mysuru Dasara is the grand procession known as "Jumbo Savari", 
+where the idol of Goddess Chamundeshwari is carried on a decorated elephant 
+through the streets of Mysuru.
+<br><br>
+
+The Mysore Palace is beautifully illuminated with thousands of lights 
+during the celebration, attracting thousands of tourists from across India and abroad.
+<br><br>
+
+Cultural programs, traditional music, dance performances, 
+wrestling competitions, exhibitions, and fairs are organized 
+throughout the city during the festival.
+<br><br>
+
+Mysuru Dasara reflects the rich heritage, royal tradition, 
+and vibrant culture of the city.</p>
+
+This legacy has fostered a distinct "Mysore style" in art, 
+architecture, music, and literature, evident in its palaces, 
+museums, and festivals.</p>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
